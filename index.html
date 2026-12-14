@@ -1,38 +1,91 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daily Tech Newsletter</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div><p class="eyebrow">Bilingual technology briefing</p><h1>Daily Tech Newsletter</h1>
-    <p class="sub">English · မြန်မာ</p></div>
-    <div class="header-actions"><button id="refreshBtn" class="secondary">Reload stories</button><button id="exportBtn">Export blog HTML</button></div>
-  </header>
-  <main>
-    <section class="intro panel">
-      <div><h2>Today's newsroom</h2><p id="updatedAt">Loading collected stories…</p></div>
-      <div class="stats"><span><b id="storyCount">0</b><small>stories loaded</small></span><span><b id="selectedCount">0</b><small>selected</small></span></div>
-    </section>
-    <section class="toolbar">
-      <input id="searchInput" type="search" placeholder="Search headlines or publishers…" aria-label="Search stories">
-      <select id="categoryFilter" aria-label="Filter category"><option value="">All topics</option><option>AI</option><option>Software</option><option>Cybersecurity</option><option>Consumer Tech</option><option>Semiconductors</option><option>Other</option></select>
-    </section>
-    <section id="stories" class="story-grid" aria-live="polite"></section>
-    <section class="panel editor">
-      <div class="section-heading"><div><p class="eyebrow">Publication editor</p><h2>Selected newsletter stories</h2></div><span class="hint">Choose stories above, then edit below.</span></div>
-      <div id="editorList"><p class="empty">No stories selected yet.</p></div>
-    </section>
-    <section class="panel image-policy">
-      <h2>Image and copyright checklist</h2>
-      <p>Do not copy publisher photographs unless reuse is permitted. Add only original or properly licensed images. Record the image source and licence for every image used.</p>
-      <label>Editorial note <textarea id="editorialNote" rows="2" placeholder="Optional editor's note…"></textarea></label>
-    </section>
-    <footer>News headlines and descriptions are collected from public RSS feeds. Check the publisher's terms before republishing content. This tool does not automatically publish to your blog.</footer>
-  </main>
-  <script src="app.js"></script>
+<header class="site-header">
+  <div>
+    <p class="eyebrow">Bilingual technology briefing</p>
+    <h1>Daily Tech Newsletter</h1>
+    <p class="sub">English · မြန်မာ</p>
+  </div>
+  <div class="header-actions">
+    <button id="refreshBtn" class="secondary">Reload stories</button>
+    <button id="exportBtn">Export blog HTML</button>
+  </div>
+</header>
+
+<main>
+  <section class="panel intro">
+    <div>
+      <h2>Today's newsroom</h2>
+      <p id="updatedAt">Loading stories…</p>
+    </div>
+    <div class="stats">
+      <span><b id="storyCount">0</b><small>stories loaded</small></span>
+      <span><b id="selectedCount">0</b><small>selected</small></span>
+    </div>
+  </section>
+
+  <section class="toolbar">
+    <input id="searchInput" type="search"
+      placeholder="Search headlines or publishers…">
+    <select id="categoryFilter">
+      <option value="">All topics</option>
+      <option>AI</option>
+      <option>Software</option>
+      <option>Cybersecurity</option>
+      <option>Consumer Tech</option>
+      <option>Semiconductors</option>
+      <option>Other</option>
+    </select>
+  </section>
+
+  <section id="stories" class="story-grid"></section>
+
+  <section class="panel editor">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Publication editor</p>
+        <h2>Selected newsletter stories</h2>
+      </div>
+      <span class="hint">Select stories above, then edit below.</span>
+    </div>
+
+    <div class="notice">
+      No paid AI API is used. The translation button opens Google Translate.
+      Review the Myanmar translation before publishing.
+    </div>
+
+    <div id="editorList">
+      <p class="empty">No stories selected yet.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Editorial note</h2>
+    <textarea id="editorialNote" rows="3"
+      placeholder="Add your own comments or introduction…"></textarea>
+  </section>
+
+  <section class="panel">
+    <h2>Image and copyright checklist</h2>
+    <p>Use original or properly licensed images. Record the image source,
+      creator and licence. Do not assume publisher photographs are reusable.</p>
+  </section>
+
+  <footer>
+    News headlines and descriptions are collected from RSS feeds.
+    Write original summaries, verify facts and check image permissions
+    before publication.
+  </footer>
+</main>
+
+<script src="app.js"></script>
 </body>
 </html>
