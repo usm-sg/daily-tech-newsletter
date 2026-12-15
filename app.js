@@ -142,7 +142,7 @@ function renderEditor() {
         <label>
           English summary
           <textarea data-field="en"
-            placeholder="Write your own English summary...">${esc(s.description || "")}</textarea>
+            placeholder="Write your own English summary...">${esc(generatePreliminarySummary(s.description))}</textarea>
         </label>
 
         <div class="edit-actions">
