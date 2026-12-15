@@ -13,6 +13,55 @@ function esc(value) {
   })[c]);
 }
 
+// Clean RSS text and decode HTML entities
+function cleanRSS(text) {
+  const element = document.createElement("textarea");
+  element.innerHTML = String(text || "");
+
+  return element.value
+    .replace(/<[^>]*>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Generate a short preliminary summary without AI
+function generatePreliminarySummary(description) {
+  const text = cleanRSS(description);
+
+  if (!text) {
+    return "";
+  }
+
+  // Split into sentences
+  const sentences = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [];
+
+  // Remove duplicate sentences
+  const unique = [];
+  const seen = new Set();
+
+  for (const sentence of sentences) {
+    const cleaned = sentence.trim();
+    const key = cleaned.toLowerCase();
+
+    if (cleaned.length < 15 || seen.has(key)) {
+      continue;
+    }
+
+    seen.add(key);
+    unique.push(cleaned);
+  }
+
+  // Short summary: maximum 3 sentences
+  let summary = unique.slice(0, 3).join(" ");
+
+  // Avoid excessively long RSS descriptions
+  if (summary.length > 550) {
+    summary = summary.slice(0, 547).trim() + "...";
+  }
+
+  return summary;
+}
+
 function articleTranslate(url) {
   return "https://translate.google.com/translate?sl=auto&tl=my&u="
     + encodeURIComponent(url);
