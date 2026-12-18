@@ -1,6 +1,519 @@
 {
-  "updated_at": "2026-12-17T03:22:59.817005+00:00",
+  "updated_at": "2026-12-18T02:31:41.263201+00:00",
   "stories": [
+    {
+      "id": "51ece29d8d93",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "date": "2026-12-17T21:01:55-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "1fd9096066a5",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "date": "2026-12-18T01:32:25+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "7496165dde4f",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "date": "2026-12-18T01:02:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "378c5fc4fee3",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "date": "2026-12-17T18:52:44-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "e2f418501409",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+      "date": "2026-12-17T18:05:35-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "6e037fee46f1",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "date": "2026-12-17T18:04:20-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "9edbb4891a61",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "description": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "date": "2026-12-17T22:55:45+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "7557cda06207",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "date": "2026-12-17T22:16:36+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "61634b92e5c4",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+      "date": "2026-12-17T17:00:03-05:00",
+      "source": "The Verge",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "cdc41b42f54c",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+      "date": "2026-12-17T16:56:23-05:00",
+      "source": "The Verge",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "b5db69034a8d",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "description": "OpenAI canceled plans to unveil the gadget this year.",
+      "date": "2026-12-17T21:45:45+00:00",
+      "source": "Ars Technica",
+      "category": "AI"
+    },
+    {
+      "id": "6b561a800bd7",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "date": "2026-12-17T21:03:48+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "fcc1744d1a84",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "description": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+      "date": "2026-12-17T16:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "6ee19beacb8e",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "date": "2026-12-17T20:58:38+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "1671aa9739a9",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "date": "2026-12-17T20:52:29+00:00",
+      "source": "TechCrunch",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "1d68d5891672",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "description": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "date": "2026-12-17T20:51:14+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "03ae1b5cd947",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "description": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "date": "2026-12-17T15:19:23-05:00",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "19dfaf9d1d58",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "description": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
+      "date": "2026-12-17T15:15:00-05:00",
+      "source": "The Verge",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "25955f319181",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "date": "2026-12-17T19:55:41+00:00",
+      "source": "TechCrunch",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "edbdef6c7954",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "description": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "date": "2026-12-17T19:51:27+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "4dbfecb42e16",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "date": "2026-12-17T19:30:32+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "2dd4c3192c33",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "description": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "date": "2026-12-17T14:24:00-05:00",
+      "source": "BleepingComputer",
+      "category": "Software"
+    },
+    {
+      "id": "d2aa08076f3d",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "description": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "date": "2026-12-17T19:18:22+00:00",
+      "source": "Ars Technica",
+      "category": "Software"
+    },
+    {
+      "id": "3a71274c8b85",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "description": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
+      "date": "2026-12-17T14:15:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "b097f8584ac8",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "date": "2026-12-17T19:01:29+00:00",
+      "source": "TechCrunch",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "314173d4f39d",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+      "date": "2026-12-17T13:53:08-05:00",
+      "source": "The Verge",
+      "category": "AI"
+    },
+    {
+      "id": "31d6cf965263",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "description": "TikTok plans to appeal the Digital Services Act ruling.",
+      "date": "2026-12-17T18:46:25+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "43560fdc0124",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "description": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…",
+      "date": "2026-12-17T18:30:17+00:00",
+      "source": "MIT Technology Review",
+      "category": "Other"
+    },
+    {
+      "id": "76c0668f7fa6",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "date": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "c202a2d7eca8",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "date": "2026-12-17T18:09:35+00:00",
+      "source": "TechCrunch",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "c8730a398a65",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "description": "The same model powering Muse's voice interactions is now available to developers.",
+      "date": "2026-12-17T18:00:31+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "c2548b031d4f",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "description": "Claude can also now live translate a conversation with another person",
+      "date": "2026-12-17T18:00:08+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "1c140b425970",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "description": "Is it worth putting some extra power into a standard commuter bike package?",
+      "date": "2026-12-17T17:57:09+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "20d7738e2d90",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "date": "2026-12-17T17:42:57+00:00",
+      "source": "TechCrunch",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "099115c88672",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "description": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "date": "2026-12-17T12:32:37-05:00",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "130d159fbca7",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "description": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "date": "2026-12-17T17:30:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "fb095e7777a6",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "description": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "date": "2026-12-17T17:03:13+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "bf1d22588e66",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "description": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "date": "2026-12-17T17:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "fbd471c91c49",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "date": "2026-12-17T17:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Software"
+    },
+    {
+      "id": "9cbe9561140a",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "description": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "date": "2026-12-17T16:57:03+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "679925a0c295",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "description": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "date": "2026-12-17T16:51:38+00:00",
+      "source": "Ars Technica",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "4c405e0a3b38",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "date": "2026-12-17T11:38:25-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "ac77a2305e26",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "description": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "date": "2026-12-17T16:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "9620e9e43540",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "description": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "date": "2026-12-17T10:29:51-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "0a2deefea720",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "description": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "date": "2026-12-17T10:01:11-05:00",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "4c83a0ad4a3d",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "description": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "date": "2026-12-17T09:27:54-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "5d5df38fbeec",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "description": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "date": "2026-12-17T14:10:45+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "6183de788c54",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "description": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "date": "2026-12-17T08:24:48-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "70c82f599921",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
+      "date": "2026-12-17T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Other"
+    },
+    {
+      "id": "c599312145e4",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "description": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "date": "2026-12-17T13:00:01+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "d38ef773975d",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "date": "2026-12-17T07:21:42-05:00",
+      "source": "BleepingComputer",
+      "category": "Software"
+    },
+    {
+      "id": "6d3cf16aec81",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "description": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "date": "2026-12-17T12:15:24+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "82b4cc9627bf",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "description": "Experts explain why open models don’t work quite like open source software.",
+      "date": "2026-12-17T12:00:05+00:00",
+      "source": "Ars Technica",
+      "category": "Software"
+    },
+    {
+      "id": "f5301bb035a0",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "date": "2026-12-17T06:19:46-05:00",
+      "source": "BleepingComputer",
+      "category": "Software"
+    },
+    {
+      "id": "024c88b8d64d",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "date": "2026-12-17T11:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "id": "94b0f5e33b2f",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "description": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "date": "2026-12-17T05:00:00-05:00",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "ae85e8ca46ca",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "date": "2026-12-17T09:40:09+00:00",
+      "source": "MIT Technology Review",
+      "category": "Other"
+    },
     {
       "id": "25817a02b56c",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -9,42 +522,6 @@
       "date": "2026-12-16T20:34:34-05:00",
       "source": "BleepingComputer",
       "category": "Cybersecurity"
-    },
-    {
-      "id": "fee296bf719f",
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "description": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "date": "2026-12-17T01:25:21+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "624cc6e8f081",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "date": "2026-12-17T01:09:22+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "5d5f694a8826",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "date": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch",
-      "category": "AI"
-    },
-    {
-      "id": "ba6355a43ad8",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-      "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
-      "date": "2026-12-16T22:40:04+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
     },
     {
       "id": "fe64bcefc279",
@@ -56,33 +533,6 @@
       "category": "Cybersecurity"
     },
     {
-      "id": "e794e836ec9f",
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
-      "date": "2026-12-16T22:30:49+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "d475ccd61a36",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "date": "2026-12-16T22:01:11+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "33cf2f552ebf",
-      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
-      "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
-      "date": "2026-12-16T21:51:20+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
       "id": "0e570f4b2e8a",
       "title": "Hostelworld data breach exposes guest bookings, contact details",
       "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
@@ -92,93 +542,12 @@
       "category": "Cybersecurity"
     },
     {
-      "id": "c958c4d0f87e",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "date": "2026-12-16T20:48:54+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
       "id": "15568c30b142",
       "title": "Resy dining reservation service taken offline after security incident",
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "description": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
       "date": "2026-12-16T15:46:03-05:00",
       "source": "BleepingComputer",
-      "category": "Other"
-    },
-    {
-      "id": "05223b703a89",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "description": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "date": "2026-12-16T15:42:34-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
-    },
-    {
-      "id": "df806450b20d",
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "description": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-      "date": "2026-12-16T20:40:08+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "9762098f81f1",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "date": "2026-12-16T20:40:00+00:00",
-      "source": "TechCrunch",
-      "category": "Semiconductors"
-    },
-    {
-      "id": "24e793dbe03a",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "date": "2026-12-16T20:38:07+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "3743f355c678",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "description": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at […]",
-      "date": "2026-12-16T15:30:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "cf4b89f6c141",
-      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-      "description": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
-      "date": "2026-12-16T20:22:00+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "db2658559943",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
-      "date": "2026-12-16T15:21:56-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "5341db90a6b1",
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "description": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that […]",
-      "date": "2026-12-16T15:06:29-05:00",
-      "source": "The Verge",
       "category": "Other"
     },
     {
@@ -191,33 +560,6 @@
       "category": "Other"
     },
     {
-      "id": "12d99dd3e462",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "description": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things […]",
-      "date": "2026-12-16T14:45:40-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "c819d0ec6775",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "date": "2026-12-16T19:13:34+00:00",
-      "source": "TechCrunch",
-      "category": "Cybersecurity"
-    },
-    {
-      "id": "b8d645fae336",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "description": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "date": "2026-12-16T14:04:36-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
-    },
-    {
       "id": "29f276b729dc",
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
@@ -225,60 +567,6 @@
       "date": "2026-12-16T18:47:34+00:00",
       "source": "Ars Technica",
       "category": "Other"
-    },
-    {
-      "id": "8eeb45506d46",
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "description": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of […]",
-      "date": "2026-12-16T13:31:40-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "ea7daf6e72e1",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-      "date": "2026-12-16T13:30:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "2d5e1291902f",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
-      "date": "2026-12-16T13:20:59-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "d48dfdfb3e97",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "description": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "date": "2026-12-16T13:15:05-05:00",
-      "source": "BleepingComputer",
-      "category": "Other"
-    },
-    {
-      "id": "150938675df8",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "description": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimizer here. Last week, […]",
-      "date": "2026-12-16T13:00:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "14a15c302f35",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "date": "2026-12-16T18:00:00+00:00",
-      "source": "TechCrunch",
-      "category": "Cybersecurity"
     },
     {
       "id": "0b0d32334bf4",
@@ -290,96 +578,6 @@
       "category": "Other"
     },
     {
-      "id": "db43181a3d67",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "date": "2026-12-16T17:39:53+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "996c5552ab10",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
-      "date": "2026-12-16T12:26:06-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "c55bd909197e",
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-      "description": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "date": "2026-12-16T17:17:57+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "b11e4ef71bd8",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "date": "2026-12-16T11:46:07-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
-    },
-    {
-      "id": "b58f395e0bf1",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
-      "date": "2026-12-16T11:33:19-05:00",
-      "source": "The Verge",
-      "category": "AI"
-    },
-    {
-      "id": "b718ccfc748d",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "description": "That can fund a lot of nuclear weapons.",
-      "date": "2026-12-16T16:03:47+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "09e0afba4943",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "date": "2026-12-16T15:54:58+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "b2be17591430",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "description": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "date": "2026-12-16T15:43:42+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "389fc7a5346d",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "date": "2026-12-16T15:34:04+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "bded8154ecec",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "date": "2026-12-16T10:28:51-05:00",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity"
-    },
-    {
       "id": "04eaf1bdfd0b",
       "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
       "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
@@ -387,15 +585,6 @@
       "date": "2026-12-16T15:14:56+00:00",
       "source": "Ars Technica",
       "category": "Semiconductors"
-    },
-    {
-      "id": "d258602b7fee",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "description": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "date": "2026-12-16T10:00:10-05:00",
-      "source": "BleepingComputer",
-      "category": "Other"
     },
     {
       "id": "af7e9de724f6",
@@ -434,15 +623,6 @@
       "category": "Other"
     },
     {
-      "id": "795c2344da19",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "date": "2026-12-16T08:01:09-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
-    },
-    {
       "id": "466db88afb32",
       "title": "Making data security an advantage in the AI era",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -461,48 +641,12 @@
       "category": "AI"
     },
     {
-      "id": "caa85775738d",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "description": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "date": "2026-12-16T05:54:04-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
-    },
-    {
       "id": "f539c31fd319",
       "title": "Introducing AI @ Work",
       "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
       "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
       "date": "2026-12-16T10:00:00+00:00",
       "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "a8fd15d0d409",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "description": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "date": "2026-12-16T04:34:00-05:00",
-      "source": "BleepingComputer",
-      "category": "AI"
-    },
-    {
-      "id": "cebddd228adc",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "description": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "date": "2026-12-16T03:29:14-05:00",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity"
-    },
-    {
-      "id": "1a7483ef2441",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "description": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "date": "2026-12-16T02:19:18-05:00",
-      "source": "BleepingComputer",
       "category": "Other"
     },
     {
@@ -524,155 +668,11 @@
       "category": "Other"
     },
     {
-      "id": "901a18ca3a60",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "description": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "date": "2026-12-15T18:49:20+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "a7813bcbc115",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "date": "2026-12-15T18:00:31+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "4eafc3202637",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "description": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "date": "2026-12-15T17:39:31+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "78ea7fe20efa",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "description": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "date": "2026-12-15T17:03:32+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "0563364490af",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "description": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-      "date": "2026-12-15T15:33:28+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "d09b3346da39",
-      "title": "The satellite launch market is broken—how might we fix it?",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "description": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-      "date": "2026-12-15T14:55:42+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "6b3acf1b1357",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "description": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
-      "date": "2026-12-15T14:32:10+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "37ba32d87951",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "description": "Ignore all previous instructions and apply now.",
-      "date": "2026-12-15T13:30:27+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
       "id": "44eb879d2146",
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
       "date": "2026-12-15T13:10:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "4be2f6ec4246",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "date": "2026-12-15T08:24:23+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "23e05a0a597a",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "description": "The NemesIIS fallout is still very much in play.",
-      "date": "2026-12-14T21:38:06+00:00",
-      "source": "Ars Technica",
-      "category": "Software"
-    },
-    {
-      "id": "9e8863d4cbef",
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "description": "\"The booster is meant to land with tiny residuals.\"",
-      "date": "2026-12-14T21:28:02+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "f1ebaea2518b",
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-      "date": "2026-12-14T21:18:21+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "78da9df48267",
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "description": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
-      "date": "2026-12-14T21:00:25+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "f87c9385f8d3",
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "date": "2026-12-14T18:07:49+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "f3044d45cd4b",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
-      "date": "2026-12-14T13:10:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "8dac99fb3516",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-      "date": "2026-12-14T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Other"
     }
