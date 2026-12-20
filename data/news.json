@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-19T02:24:55.271859+00:00",
+  "updated_at": "2026-12-20T02:03:14.759757+00:00",
   "stories": [
+    {
+      "id": "4f524aab29b9",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "date": "2026-12-19T21:46:30+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "bf7e826993dd",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "description": "NYC passed a separate ban on December 12.",
+      "date": "2026-12-19T21:26:42+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "ec58ed4a7e9c",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "date": "2026-12-19T20:43:28+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "a064e7997338",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "date": "2026-12-19T20:05:57+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "996c5552ab10",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
+      "date": "2026-12-19T13:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "ff3b62ea322d",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "date": "2026-12-19T18:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "b0ef875cf3d2",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "date": "2026-12-19T17:23:18+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "f595eb2636fc",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "date": "2026-12-19T10:26:32-05:00",
+      "source": "BleepingComputer",
+      "category": "AI"
+    },
+    {
+      "id": "dd53c142f6d7",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "date": "2026-12-19T10:17:34-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "55036d1e032c",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+      "date": "2026-12-19T10:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "62ac0a4ffafc",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "date": "2026-12-19T10:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "e6d959b1ae83",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "date": "2026-12-19T09:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "38918de659b2",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "description": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
+      "date": "2026-12-19T09:00:00-05:00",
+      "source": "The Verge",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "628588c4c4ef",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "date": "2026-12-19T08:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "99610d5858b0",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "description": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "date": "2026-12-19T12:15:32+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "4be900d8dfa9",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "date": "2026-12-19T02:45:00+00:00",
+      "source": "TechCrunch",
+      "category": "Cybersecurity"
+    },
     {
       "id": "6471771f0208",
       "title": "What Colossal didn’t say about its dire wolves",
@@ -272,66 +416,12 @@
       "category": "Consumer Tech"
     },
     {
-      "id": "230d34613649",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "description": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
-      "date": "2026-12-18T10:21:38-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "64d72d993200",
-      "title": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "description": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
-      "date": "2026-12-18T10:18:04-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
       "id": "21ab7510fabb",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "description": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
       "date": "2026-12-18T10:00:10-05:00",
       "source": "BleepingComputer",
-      "category": "Other"
-    },
-    {
-      "id": "bd27f92cf11e",
-      "title": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "description": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
-      "date": "2026-12-18T09:39:32-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "1ad46f1099ea",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "description": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
-      "date": "2026-12-18T09:21:39-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "f32d97a58e60",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "description": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
-      "date": "2026-12-18T09:18:28-05:00",
-      "source": "The Verge",
-      "category": "Semiconductors"
-    },
-    {
-      "id": "33d54d62b180",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "description": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
-      "date": "2026-12-18T09:00:00-05:00",
-      "source": "The Verge",
       "category": "Other"
     },
     {
@@ -470,15 +560,6 @@
       "category": "Other"
     },
     {
-      "id": "1671aa9739a9",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "description": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "date": "2026-12-17T20:52:29+00:00",
-      "source": "TechCrunch",
-      "category": "Semiconductors"
-    },
-    {
       "id": "1d68d5891672",
       "title": "Celebrate the holidays with this nanoscale Christmas tree",
       "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
@@ -497,30 +578,12 @@
       "category": "Cybersecurity"
     },
     {
-      "id": "25955f319181",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "description": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "date": "2026-12-17T19:55:41+00:00",
-      "source": "TechCrunch",
-      "category": "Semiconductors"
-    },
-    {
       "id": "edbdef6c7954",
       "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
       "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
       "description": "Memory production for Apple's in-house modems is expected to begin in 2028.",
       "date": "2026-12-17T19:51:27+00:00",
       "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "4dbfecb42e16",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
-      "date": "2026-12-17T19:30:32+00:00",
-      "source": "TechCrunch",
       "category": "Other"
     },
     {
@@ -533,33 +596,6 @@
       "category": "Software"
     },
     {
-      "id": "d2aa08076f3d",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "description": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "date": "2026-12-17T19:18:22+00:00",
-      "source": "Ars Technica",
-      "category": "Software"
-    },
-    {
-      "id": "b097f8584ac8",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "date": "2026-12-17T19:01:29+00:00",
-      "source": "TechCrunch",
-      "category": "Consumer Tech"
-    },
-    {
-      "id": "31d6cf965263",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "description": "TikTok plans to appeal the Digital Services Act ruling.",
-      "date": "2026-12-17T18:46:25+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
       "id": "43560fdc0124",
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
@@ -567,24 +603,6 @@
       "date": "2026-12-17T18:30:17+00:00",
       "source": "MIT Technology Review",
       "category": "Other"
-    },
-    {
-      "id": "76c0668f7fa6",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "c202a2d7eca8",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "date": "2026-12-17T18:09:35+00:00",
-      "source": "TechCrunch",
-      "category": "Consumer Tech"
     },
     {
       "id": "099115c88672",
@@ -603,24 +621,6 @@
       "date": "2026-12-17T11:38:25-05:00",
       "source": "BleepingComputer",
       "category": "Other"
-    },
-    {
-      "id": "9620e9e43540",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "description": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "date": "2026-12-17T10:29:51-05:00",
-      "source": "BleepingComputer",
-      "category": "Other"
-    },
-    {
-      "id": "0a2deefea720",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "description": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "date": "2026-12-17T10:01:11-05:00",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity"
     },
     {
       "id": "70c82f599921",
