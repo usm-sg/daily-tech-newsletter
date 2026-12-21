@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-12-20T02:03:14.759757+00:00",
+  "updated_at": "2026-12-21T02:25:01.130164+00:00",
   "stories": [
+    {
+      "id": "305e0e084d57",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "date": "2026-12-20T21:03:04-05:00",
+      "source": "The Verge",
+      "category": "AI"
+    },
+    {
+      "id": "53b50c02e22b",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "date": "2026-12-21T01:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "a7de0e012d46",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "date": "2026-12-20T21:48:42+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "b58f6db9e047",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "description": "The House could take up the bill on Monday.",
+      "date": "2026-12-20T21:05:06+00:00",
+      "source": "TechCrunch",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "9c1561fbfb97",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "date": "2026-12-20T18:34:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "89d2a35976f4",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+      "date": "2026-12-20T13:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "a0b59f8d6d20",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "date": "2026-12-20T17:26:34+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "5e10875c0c28",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "date": "2026-12-20T17:05:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "727ee636288c",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "date": "2026-12-20T16:10:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "4c1e91f01a2e",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "description": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "date": "2026-12-20T10:26:44-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "2e082e72b9a3",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+      "date": "2026-12-20T09:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "b676e89ec31d",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+      "date": "2026-12-20T08:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "1542d11f4e0d",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "description": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "date": "2026-12-20T12:05:36+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "c42d35410246",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "date": "2026-12-20T06:59:15-05:00",
+      "source": "The Verge",
+      "category": "AI"
+    },
     {
       "id": "4f524aab29b9",
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
@@ -119,15 +245,6 @@
       "category": "Consumer Tech"
     },
     {
-      "id": "628588c4c4ef",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "date": "2026-12-19T08:00:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
       "id": "99610d5858b0",
       "title": "Trump aims to cement lax methane rules for oil and gas",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
@@ -155,15 +272,6 @@
       "category": "Other"
     },
     {
-      "id": "92b78ba7f8d5",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
-      "date": "2026-12-18T18:47:42-05:00",
-      "source": "The Verge",
-      "category": "Consumer Tech"
-    },
-    {
       "id": "2cdcfbd5f187",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -182,15 +290,6 @@
       "category": "Other"
     },
     {
-      "id": "2fe628f83eba",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-      "date": "2026-12-18T18:04:08-05:00",
-      "source": "The Verge",
-      "category": "AI"
-    },
-    {
       "id": "c4eafe5620a7",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
@@ -207,15 +306,6 @@
       "date": "2026-12-18T17:41:27-05:00",
       "source": "BleepingComputer",
       "category": "Cybersecurity"
-    },
-    {
-      "id": "d2f963af8d6b",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "date": "2026-12-18T17:37:33-05:00",
-      "source": "The Verge",
-      "category": "Other"
     },
     {
       "id": "45481d8b15ab",
@@ -317,15 +407,6 @@
       "category": "Other"
     },
     {
-      "id": "b600dea6435c",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-      "date": "2026-12-18T14:01:12-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
       "id": "9e2add8012de",
       "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
       "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
@@ -396,15 +477,6 @@
       "date": "2026-12-18T16:33:45+00:00",
       "source": "Ars Technica",
       "category": "Other"
-    },
-    {
-      "id": "2eef5e54d0f9",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "date": "2026-12-18T16:00:00+00:00",
-      "source": "TechCrunch",
-      "category": "AI"
     },
     {
       "id": "b2a5a9355f3c",
@@ -497,42 +569,6 @@
       "category": "Cybersecurity"
     },
     {
-      "id": "1fd9096066a5",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "date": "2026-12-18T01:32:25+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "7496165dde4f",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "date": "2026-12-18T01:02:00+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "9edbb4891a61",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "description": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "date": "2026-12-17T22:55:45+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "7557cda06207",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "date": "2026-12-17T22:16:36+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
       "id": "b5db69034a8d",
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
@@ -540,24 +576,6 @@
       "date": "2026-12-17T21:45:45+00:00",
       "source": "Ars Technica",
       "category": "AI"
-    },
-    {
-      "id": "6b561a800bd7",
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-      "date": "2026-12-17T21:03:48+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "6ee19beacb8e",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "date": "2026-12-17T20:58:38+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
     },
     {
       "id": "1d68d5891672",
@@ -576,15 +594,6 @@
       "date": "2026-12-17T15:19:23-05:00",
       "source": "BleepingComputer",
       "category": "Cybersecurity"
-    },
-    {
-      "id": "edbdef6c7954",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "description": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "date": "2026-12-17T19:51:27+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
     },
     {
       "id": "2dd4c3192c33",
@@ -612,15 +621,6 @@
       "date": "2026-12-17T12:32:37-05:00",
       "source": "BleepingComputer",
       "category": "Cybersecurity"
-    },
-    {
-      "id": "4c405e0a3b38",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "date": "2026-12-17T11:38:25-05:00",
-      "source": "BleepingComputer",
-      "category": "Other"
     },
     {
       "id": "70c82f599921",
