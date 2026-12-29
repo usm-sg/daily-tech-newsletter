@@ -1,6 +1,312 @@
 {
-  "updated_at": "2026-12-28T03:00:19.780692+00:00",
+  "updated_at": "2026-12-29T04:46:44.922356+00:00",
   "stories": [
+    {
+      "id": "d98d15f21a0a",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "description": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "date": "2026-12-28T17:51:08-05:00",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "a5afb46d3620",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "date": "2026-12-28T22:30:28+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "4d67993bdc1e",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "date": "2026-12-28T16:37:41-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "89a3a6fec923",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "date": "2026-12-28T21:27:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "4aeca8392534",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "date": "2026-12-28T21:24:37+00:00",
+      "source": "TechCrunch",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "c1e338e4e327",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "description": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "date": "2026-12-28T21:06:04+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "c7432ebaf234",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "date": "2026-12-28T20:33:01+00:00",
+      "source": "TechCrunch",
+      "category": "AI"
+    },
+    {
+      "id": "769f87ec4ab5",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "description": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "date": "2026-12-28T14:59:35-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "2b84cdcda177",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "date": "2026-12-28T19:41:10+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "e8592df635a0",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "description": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "date": "2026-12-28T19:35:02+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "0f71c03a3190",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "description": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "date": "2026-12-28T19:08:14+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "ffca1c17f501",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "description": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+      "date": "2026-12-28T12:16:06-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "3050ecd79738",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "description": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "date": "2026-12-28T17:05:07+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "00eef003903e",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "date": "2026-12-28T16:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "64c11c067fd0",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "description": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+      "date": "2026-12-28T10:46:39-05:00",
+      "source": "The Verge",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "9f189192657b",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "date": "2026-12-28T10:45:22-05:00",
+      "source": "BleepingComputer",
+      "category": "AI"
+    },
+    {
+      "id": "90f9ffd6b604",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "date": "2026-12-28T10:23:54-05:00",
+      "source": "BleepingComputer",
+      "category": "Software"
+    },
+    {
+      "id": "15b7a4e9afca",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "date": "2026-12-28T10:13:10-05:00",
+      "source": "The Verge",
+      "category": "Semiconductors"
+    },
+    {
+      "id": "3dcde3806eb1",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "description": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "date": "2026-12-28T15:13:05+00:00",
+      "source": "Ars Technica",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "3e3b55e14676",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "date": "2026-12-28T15:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "f6608a40dea3",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "date": "2026-12-28T09:39:18-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "2f3cdb65c801",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "description": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "date": "2026-12-28T14:04:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "cc5cae8d482a",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "description": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "date": "2026-12-28T14:00:34+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "f209a8fe6d0d",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "description": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+      "date": "2026-12-28T09:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "3f75a4622725",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "description": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "date": "2026-12-28T08:28:56-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "535832d7115b",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "date": "2026-12-28T13:00:38+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "a99654489733",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "date": "2026-12-28T08:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "ceb80ababb20",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "date": "2026-12-28T07:30:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "c16969f7c5b6",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "description": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "date": "2026-12-28T07:23:41-05:00",
+      "source": "BleepingComputer",
+      "category": "Other"
+    },
+    {
+      "id": "45395bbec736",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "description": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "date": "2026-12-28T12:00:05+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "b7a640fb26e6",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "description": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+      "date": "2026-12-28T07:00:00-05:00",
+      "source": "The Verge",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "24aa254149a0",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "date": "2026-12-28T07:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "acff034bb9ee",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "description": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+      "date": "2026-12-28T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Other"
+    },
+    {
+      "id": "159ea79d8866",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "description": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "date": "2026-12-28T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "Other"
+    },
     {
       "id": "9c96e181c491",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -41,7 +347,7 @@
       "id": "740459231b16",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "description": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
       "date": "2026-12-27T17:18:49+00:00",
       "source": "TechCrunch",
       "category": "Other"
@@ -113,7 +419,7 @@
       "id": "1088c21ad796",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "description": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "date": "2026-12-26T21:30:32+00:00",
       "source": "TechCrunch",
       "category": "Other"
@@ -146,30 +452,12 @@
       "category": "Other"
     },
     {
-      "id": "66f30a4bb19f",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "date": "2026-12-26T16:00:00+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
       "id": "17a9de14ad22",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
       "date": "2026-12-26T10:32:34-05:00",
       "source": "BleepingComputer",
-      "category": "Other"
-    },
-    {
-      "id": "36ebc8e99fdd",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "date": "2026-12-26T15:00:00+00:00",
-      "source": "TechCrunch",
       "category": "Other"
     },
     {
@@ -182,42 +470,6 @@
       "category": "Cybersecurity"
     },
     {
-      "id": "b53fef626f03",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "description": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-      "date": "2026-12-26T08:00:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "588894669ce2",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-      "date": "2026-12-26T07:00:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "975a45bdb245",
-      "title": "A look back at the European unicorns of 2026",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "date": "2026-12-25T23:45:00+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "a8120882957d",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "date": "2026-12-25T23:25:29+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
       "id": "4a3ad37d1c0f",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -225,33 +477,6 @@
       "date": "2026-12-25T10:21:32-05:00",
       "source": "BleepingComputer",
       "category": "Software"
-    },
-    {
-      "id": "eed303663640",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-      "date": "2026-12-25T08:00:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "c1091c55604d",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "date": "2026-12-25T07:00:00-05:00",
-      "source": "The Verge",
-      "category": "Semiconductors"
-    },
-    {
-      "id": "24bf34fe365c",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-      "date": "2026-12-25T07:00:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
     },
     {
       "id": "f0b9365ea687",
@@ -272,15 +497,6 @@
       "category": "Other"
     },
     {
-      "id": "c556a47a1de8",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "date": "2026-12-24T22:32:42+00:00",
-      "source": "TechCrunch",
-      "category": "AI"
-    },
-    {
       "id": "ffab61f442dd",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -299,51 +515,6 @@
       "category": "Other"
     },
     {
-      "id": "dd87d41dc2fa",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "date": "2026-12-24T13:00:00-05:00",
-      "source": "The Verge",
-      "category": "Software"
-    },
-    {
-      "id": "82d1d3a3f364",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "date": "2026-12-24T16:38:02+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "221d5fba85d4",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "date": "2026-12-24T16:01:28+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "42591994c18e",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "description": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "date": "2026-12-24T15:40:17+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "b543c165d022",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "description": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
-      "date": "2026-12-24T10:30:00-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
       "id": "f278851f40e0",
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
@@ -351,42 +522,6 @@
       "date": "2026-12-24T15:00:23+00:00",
       "source": "Ars Technica",
       "category": "Other"
-    },
-    {
-      "id": "ff1d0d2ea57e",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "date": "2026-12-24T15:00:00+00:00",
-      "source": "TechCrunch",
-      "category": "AI"
-    },
-    {
-      "id": "0bdc250ceaea",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "date": "2026-12-24T09:00:43-05:00",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity"
-    },
-    {
-      "id": "ef080b5efb91",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-      "date": "2026-12-24T08:08:03-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "a6c398fd2238",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "description": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "date": "2026-12-24T08:02:50-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
     },
     {
       "id": "141812b25c43",
@@ -407,15 +542,6 @@
       "category": "Other"
     },
     {
-      "id": "d46863fba7ac",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "date": "2026-12-24T05:50:25-05:00",
-      "source": "BleepingComputer",
-      "category": "Software"
-    },
-    {
       "id": "28332c26199e",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -423,15 +549,6 @@
       "date": "2026-12-24T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Software"
-    },
-    {
-      "id": "880d98c082a8",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "date": "2026-12-24T04:49:51-05:00",
-      "source": "BleepingComputer",
-      "category": "Other"
     },
     {
       "id": "639b48943174",
@@ -452,39 +569,12 @@
       "category": "Other"
     },
     {
-      "id": "213f4ab6d70f",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "description": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "date": "2026-12-23T15:56:29-05:00",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity"
-    },
-    {
-      "id": "32a326985973",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "description": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "date": "2026-12-23T15:19:22-05:00",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity"
-    },
-    {
       "id": "c1acc2c1cde9",
       "title": "One of the most intricate planetary missions ever stung by its own complexity",
       "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "description": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
       "date": "2026-12-23T19:00:10+00:00",
       "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "c14f20ea4642",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "description": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "date": "2026-12-23T13:33:14-05:00",
-      "source": "BleepingComputer",
       "category": "Other"
     },
     {
@@ -503,15 +593,6 @@
       "description": "Only a subset of cases present the random data as genuine, though.",
       "date": "2026-12-23T17:50:51+00:00",
       "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "eddce57f8f85",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "date": "2026-12-23T12:40:49-05:00",
-      "source": "BleepingComputer",
       "category": "Other"
     },
     {
@@ -569,57 +650,12 @@
       "category": "Other"
     },
     {
-      "id": "bc6bfb93b51f",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "description": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "date": "2026-12-23T15:34:47+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "c4992319b6a6",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "description": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "date": "2026-12-23T15:30:14+00:00",
-      "source": "Ars Technica",
-      "category": "AI"
-    },
-    {
-      "id": "7eec5c1431dd",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "description": "Now it’s time to see how many of those preorders turn into real orders.",
-      "date": "2026-12-23T14:41:35+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
       "id": "04267a1b341b",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
       "date": "2026-12-23T13:10:00+00:00",
       "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "8dda392ff7c5",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "description": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "date": "2026-12-23T12:00:55+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "8d602c0e571c",
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "description": "Wait, were there games released this year that weren't GTA VI ?",
-      "date": "2026-12-23T12:00:48+00:00",
-      "source": "Ars Technica",
       "category": "Other"
     },
     {
@@ -632,47 +668,11 @@
       "category": "Other"
     },
     {
-      "id": "0cc9e39c8a75",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "date": "2026-12-22T23:14:44+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "1255573675ec",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "date": "2026-12-22T22:30:19+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
       "id": "7897f9fcce77",
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
       "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
       "date": "2026-12-22T13:10:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "454545459dca",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-      "date": "2026-12-22T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Consumer Tech"
-    },
-    {
-      "id": "02c4ee198c41",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "description": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
-      "date": "2026-12-22T10:00:00+00:00",
       "source": "MIT Technology Review",
       "category": "Other"
     }
