@@ -1,6 +1,141 @@
 {
-  "updated_at": "2027-01-01T03:53:02.145944+00:00",
+  "updated_at": "2027-01-02T03:34:14.028168+00:00",
   "stories": [
+    {
+      "id": "51d23a277cd2",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "date": "2027-01-01T16:08:31-05:00",
+      "source": "The Verge",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "fad64511b3e0",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "date": "2027-01-01T19:01:50+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "4db02d5414d5",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "description": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "date": "2027-01-01T13:03:32-05:00",
+      "source": "The Verge",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "141e9de57286",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "date": "2027-01-01T18:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "c963a1607a6f",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "description": "Different cells respond differently, and we don't know what mediates the effect.",
+      "date": "2027-01-01T17:01:02+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "5090f6b18d17",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "date": "2027-01-01T17:00:00+00:00",
+      "source": "TechCrunch",
+      "category": "Other"
+    },
+    {
+      "id": "953292800cf8",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "date": "2027-01-01T11:56:47-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "b37f8985f987",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "description": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "date": "2027-01-01T16:21:15+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "2a237d265509",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "description": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "date": "2027-01-01T14:11:07+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "8ae0750b5fdb",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "description": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+      "date": "2027-01-01T09:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "639d5646de2a",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "description": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "date": "2027-01-01T08:31:39-05:00",
+      "source": "BleepingComputer",
+      "category": "Consumer Tech"
+    },
+    {
+      "id": "c6fd94d5401c",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "date": "2027-01-01T08:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "6d2175c5a0f0",
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+      "date": "2027-01-01T08:00:00-05:00",
+      "source": "The Verge",
+      "category": "Other"
+    },
+    {
+      "id": "a50bf715e48b",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "description": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "date": "2027-01-01T13:00:00+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
+    {
+      "id": "b9e991443f39",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "date": "2027-01-01T12:00:59+00:00",
+      "source": "Ars Technica",
+      "category": "Other"
+    },
     {
       "id": "212a22a69440",
       "title": "The government squeezes in one more startup stake before 2027",
@@ -146,15 +281,6 @@
       "category": "Other"
     },
     {
-      "id": "ab9d27f1a042",
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "description": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…",
-      "date": "2026-12-31T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
       "id": "eec837a818cc",
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
@@ -162,15 +288,6 @@
       "date": "2026-12-31T03:15:23-05:00",
       "source": "BleepingComputer",
       "category": "Software"
-    },
-    {
-      "id": "96841d53f4b5",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "description": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]",
-      "date": "2026-12-30T17:59:07-05:00",
-      "source": "The Verge",
-      "category": "Other"
     },
     {
       "id": "22494c23da08",
@@ -206,15 +323,6 @@
       "description": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
       "date": "2026-12-30T18:49:46+00:00",
       "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "bc25b8d46514",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "description": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
-      "date": "2026-12-30T13:25:25-05:00",
-      "source": "The Verge",
       "category": "Other"
     },
     {
@@ -272,39 +380,12 @@
       "category": "Cybersecurity"
     },
     {
-      "id": "41f4a66d4985",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "description": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
-      "date": "2026-12-30T10:23:46-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
       "id": "4a2a24b3eddf",
       "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
       "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
       "date": "2026-12-30T15:00:00+00:00",
       "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "cbb9f8e25f6f",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-      "date": "2026-12-30T09:28:47-05:00",
-      "source": "The Verge",
-      "category": "Other"
-    },
-    {
-      "id": "cefe7bf109d6",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "description": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […]",
-      "date": "2026-12-30T09:00:00-05:00",
-      "source": "The Verge",
       "category": "Other"
     },
     {
@@ -335,15 +416,6 @@
       "category": "Software"
     },
     {
-      "id": "14b2d5809146",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
-      "date": "2026-12-30T08:00:00-05:00",
-      "source": "The Verge",
-      "category": "Semiconductors"
-    },
-    {
       "id": "c054d645650f",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
@@ -359,33 +431,6 @@
       "description": "One court after another rejects claim that sports event contracts aren't gambling.",
       "date": "2026-12-30T12:00:04+00:00",
       "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "443f8329e5c1",
-      "title": "Job titles of the future: Neural implant trainer",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "description": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
-      "date": "2026-12-30T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "911b0418227d",
-      "title": "Here are the climate highs and lows of 2026",
-      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "description": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
-      "date": "2026-12-30T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "fe37c7b9686b",
-      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-      "description": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
-      "date": "2026-12-30T10:00:00+00:00",
-      "source": "MIT Technology Review",
       "category": "Other"
     },
     {
@@ -461,15 +506,6 @@
       "category": "Semiconductors"
     },
     {
-      "id": "26f6f61eeabc",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "description": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "date": "2026-12-29T14:17:32-05:00",
-      "source": "BleepingComputer",
-      "category": "Other"
-    },
-    {
       "id": "23cc1782141a",
       "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
       "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
@@ -497,24 +533,6 @@
       "category": "Semiconductors"
     },
     {
-      "id": "7a0259484ca0",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "date": "2026-12-29T16:00:00+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
-      "id": "bb7cf6f444d2",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "date": "2026-12-29T15:45:00+00:00",
-      "source": "TechCrunch",
-      "category": "Other"
-    },
-    {
       "id": "5d6ba2c1d2ee",
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
@@ -531,24 +549,6 @@
       "date": "2026-12-29T12:00:15+00:00",
       "source": "Ars Technica",
       "category": "Other"
-    },
-    {
-      "id": "f7fab74bd7a1",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
-      "date": "2026-12-29T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "4578982f5daa",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
-      "date": "2026-12-29T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Cybersecurity"
     },
     {
       "id": "c1e338e4e327",
@@ -585,98 +585,8 @@
       "date": "2026-12-28T15:13:05+00:00",
       "source": "Ars Technica",
       "category": "Cybersecurity"
-    },
-    {
-      "id": "cc5cae8d482a",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "description": "Awareness of predators seems to spread like a contagion through gaze networks.",
-      "date": "2026-12-28T14:00:34+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "535832d7115b",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "date": "2026-12-28T13:00:38+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "45395bbec736",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "description": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "date": "2026-12-28T12:00:05+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "acff034bb9ee",
-      "title": "This invisible light could make indoor air safer",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "description": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
-      "date": "2026-12-28T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "159ea79d8866",
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "description": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
-      "date": "2026-12-28T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "f0b9365ea687",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "description": "This holiday season, give the gift of repairability.",
-      "date": "2026-12-25T11:00:28+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "2c42585982cc",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-      "date": "2026-12-25T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Other"
-    },
-    {
-      "id": "7ddd194c3039",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "description": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "date": "2026-12-24T18:44:38+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "f278851f40e0",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "description": "Watching Earth from spacecraft to understand what living planets look like.",
-      "date": "2026-12-24T15:00:23+00:00",
-      "source": "Ars Technica",
-      "category": "Other"
-    },
-    {
-      "id": "28332c26199e",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "date": "2026-12-24T10:00:00+00:00",
-      "source": "MIT Technology Review",
-      "category": "Software"
     }
   ],
-  "total_stories": 75,
+  "total_stories": 65,
   "note": "RSS metadata for editorial use. Write original summaries and verify facts."
 }
